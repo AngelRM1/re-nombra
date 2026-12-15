@@ -5,7 +5,7 @@ previa antes de aplicar. Nada se renombra sin que lo veas primero en la lista.
 
 **Creado por Nous Logic — nouslogic.xyz**
 
-Página del proyecto: https://utilidades.nouslogic.xyz/renombraviva
+Página del proyecto: https://utilidades.nouslogic.xyz/renombra
 
 ## Descargar
 
