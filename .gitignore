@@ -1,0 +1,12 @@
+# Compilacion .NET
+bin/
+obj/
+publish/
+
+# Paquetes descargables (van en GitHub Releases, no en el repo)
+*.zip
+
+# Visual Studio / usuario
+.vs/
+*.user
+*.suo
